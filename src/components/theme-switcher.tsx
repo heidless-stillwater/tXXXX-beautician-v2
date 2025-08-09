@@ -1,3 +1,4 @@
+
 'use client'
 
 import * as React from 'react'
@@ -25,57 +26,25 @@ const categoryLabels: Record<ThemeCategory, string> = {
   customThemes: 'Custom',
 }
 
-const descriptiveThemeNames: Record<string, string> = {
-  'BeautiPro': 'BeautiPro',
-  'CoachSync Green': 'CoachSync Green',
-  'Ruby & Sky': 'Ruby & Sky',
-  'Coolish Slate': 'Coolish Slate',
-  'Fuchsia & Cyan': 'Fuchsia & Cyan',
-  'Indigo & Amber': 'Indigo & Amber',
-  'Indigo Night': 'Indigo Night',
-  'Emerald Isle': 'Emerald Isle',
-  'SparkLink Electric': 'SparkLink Electric',
-  'SET_1_PALETTE_0': 'Ocean Breeze',
-  'SET_1_PALETTE_1': 'Cosmic Indigo',
-  'SET_1_PALETTE_2': 'Coral Grove',
-  'SET_1_PALETTE_3': 'Red Sky',
-  'SET_1_PALETTE_4': 'Cool Slate',
-  'SET_1_PALETTE_5': 'Pastel Sky',
-  'SET_1_PALETTE_6': 'Neon Fusion',
-  'SET_1_PALETTE_7': 'Material Blue',
-  'SET_1_PALETTE_8': 'Vaporwave Violet',
-  'SET_1_PALETTE_9': 'Growth Green',
-  'SET_1_PALETTE_10': 'Azure Gleam',
-  'SET_1_PALETTE_11': 'Cyber Sapphire',
-  'SET_1_PALETTE_12': 'Emerald Echo',
-  'SET_1_PALETTE_13': 'Arctic Blue',
-  'SET_1_PALETTE_14': 'Ocean Current',
-  'SET_1_PALETTE_15': 'Tech Tonic',
-  'SET_1_PALETTE_16': 'Nova',
-  'SET_1_PALETTE_17': 'Eclipse',
-};
-
-function getDescriptiveThemeName(themeName: string): string {
-    return descriptiveThemeNames[themeName] || themeName;
-}
-
 function ThemeColorSwatch({ theme, size = 'sm' }: { theme: ThemeDefinition; size?: 'sm' | 'md' }) {
     const { mode } = useTheme();
     const sizeClasses = size === 'md' ? 'w-4 h-4' : 'w-3 h-3'
 
-    const primaryColor = theme[mode]['--primary'];
-    const accentColor = theme.light['--accent']; // Use a fixed accent for swatch consistency
+    const primaryColor = mode === 'dark' ? theme.dark['--primary'] : theme.light['--primary'];
+    const accentColor = mode === 'dark' ? (theme.dark['--accent'] || theme.light['--accent']) : theme.light['--accent'];
     
     return (
         <div className="relative flex items-center justify-center" style={{ width: size === 'md' ? '20px' : '16px', height: size === 'md' ? '20px' : '16px' }}>
             <div 
                 className={`${sizeClasses} rounded-full border border-border/50`} 
-                style={{ backgroundColor: `hsl(${primaryColor})`, position: 'absolute', top: 0, left: 0 }} 
+                style={{ backgroundColor: `hsl(${primaryColor})`, position: 'absolute', top: 0, left: 0, zIndex: 1 }} 
             />
-            <div 
-                className={`${sizeClasses} rounded-full border border-border/50`} 
-                style={{ backgroundColor: `hsl(${accentColor})`, position: 'absolute', bottom: 0, right: 0 }} 
-            />
+            {accentColor &&
+              <div 
+                  className={`${sizeClasses} rounded-full border border-border/50`} 
+                  style={{ backgroundColor: `hsl(${accentColor})`, position: 'absolute', bottom: 0, right: 0 }} 
+              />
+            }
         </div>
     )
 }
@@ -111,12 +80,7 @@ function ThemeMenuItem({ theme, category, isActive }: {
       className="flex items-center justify-between gap-2 cursor-pointer"
     >
       <div className="flex items-center gap-2">
-        {theme.symbol && (
-          <span className="text-sm font-medium" style={{ color: `hsl(${theme.swatchColor})` }}>
-            {theme.symbol}
-          </span>
-        )}
-        <span>{getDescriptiveThemeName(theme.name)}</span>
+        <span>{theme.name}</span>
       </div>
       <div className="flex items-center gap-2">
         <ThemeColorSwatch theme={theme} />
@@ -164,5 +128,3 @@ export function ThemeSwitcher() {
     </DropdownMenu>
   )
 }
-
-    
