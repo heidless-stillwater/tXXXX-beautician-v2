@@ -35,24 +35,24 @@ const descriptiveThemeNames: Record<string, string> = {
   'Indigo Night': 'Indigo Night',
   'Emerald Isle': 'Emerald Isle',
   'SparkLink Electric': 'SparkLink Electric',
-  SET_1_PALETTE_0: 'Ocean Breeze',
-  SET_1_PALETTE_1: 'Cosmic Indigo',
-  SET_1_PALETTE_2: 'Coral Grove',
-  SET_1_PALETTE_3: 'Red Sky',
-  SET_1_PALETTE_4: 'Cool Slate',
-  SET_1_PALETTE_5: 'Pastel Sky',
-  SET_1_PALETTE_6: 'Neon Fusion',
-  SET_1_PALETTE_7: 'Material Blue',
-  SET_1_PALETTE_8: 'Vaporwave Violet',
-  SET_1_PALETTE_9: 'Growth Green',
-  SET_1_PALETTE_10: 'Azure Gleam',
-  SET_1_PALETTE_11: 'Cyber Sapphire',
-  SET_1_PALETTE_12: 'Emerald Echo',
-  SET_1_PALETTE_13: 'Arctic Blue',
-  SET_1_PALETTE_14: 'Ocean Current',
-  SET_1_PALETTE_15: 'Tech Tonic',
-  SET_1_PALETTE_16: 'Nova',
-  SET_1_PALETTE_17: 'Eclipse',
+  'SET_1_PALETTE_0': 'Ocean Breeze',
+  'SET_1_PALETTE_1': 'Cosmic Indigo',
+  'SET_1_PALETTE_2': 'Coral Grove',
+  'SET_1_PALETTE_3': 'Red Sky',
+  'SET_1_PALETTE_4': 'Cool Slate',
+  'SET_1_PALETTE_5': 'Pastel Sky',
+  'SET_1_PALETTE_6': 'Neon Fusion',
+  'SET_1_PALETTE_7': 'Material Blue',
+  'SET_1_PALETTE_8': 'Vaporwave Violet',
+  'SET_1_PALETTE_9': 'Growth Green',
+  'SET_1_PALETTE_10': 'Azure Gleam',
+  'SET_1_PALETTE_11': 'Cyber Sapphire',
+  'SET_1_PALETTE_12': 'Emerald Echo',
+  'SET_1_PALETTE_13': 'Arctic Blue',
+  'SET_1_PALETTE_14': 'Ocean Current',
+  'SET_1_PALETTE_15': 'Tech Tonic',
+  'SET_1_PALETTE_16': 'Nova',
+  'SET_1_PALETTE_17': 'Eclipse',
 };
 
 function getDescriptiveThemeName(themeName: string): string {
@@ -164,3 +164,5 @@ export function ThemeSwitcher() {
     </DropdownMenu>
   )
 }
+
+    
