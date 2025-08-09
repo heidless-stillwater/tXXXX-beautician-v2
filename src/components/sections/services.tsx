@@ -5,7 +5,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Gem, Leaf, Eye, Droplets, Sun } from "lucide-react";
+import { Gem, Leaf, Eye, Droplets, Sun, Sparkles } from "lucide-react";
 
 const services = [
   {
@@ -44,7 +44,7 @@ const services = [
     price: "From £120",
   },
   {
-    icon: <SparklesIcon className="h-8 w-8 text-primary" />,
+    icon: <Sparkles className="h-8 w-8 text-primary" />,
     title: "Expert Makeup Artistry",
     description:
       "Professional makeup application for special occasions, using high-quality products to create a flawless finish.",
@@ -83,27 +83,3 @@ export default function Services() {
     </section>
   );
 }
-
-// A fallback SparklesIcon in case lucide-react doesn't have one
-function SparklesIcon(props: React.SVGProps<SVGSVGElement>) {
-    return (
-      <svg
-        {...props}
-        xmlns="http://www.w3.org/2000/svg"
-        width="24"
-        height="24"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      >
-        <path d="m12 3-1.9 3.8-4.1.6 3 2.9-.7 4.1 3.7-1.9 3.7 1.9-.7-4.1 3-2.9-4.1-.6L12 3Z" />
-        <path d="M5 11.5 3.5 13l-1.5-1.5" />
-        <path d="m22 7-1.5 1.5L19 7" />
-        <path d="M19 17.5 20.5 19l1.5-1.5" />
-        <path d="m5 6.5 1.5-1.5L8 6.5" />
-      </svg>
-    )
-  }
