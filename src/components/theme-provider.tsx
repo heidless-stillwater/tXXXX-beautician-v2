@@ -83,15 +83,14 @@ export function ThemeProvider({
     root.classList.remove('light', 'dark');
     root.classList.add(mode);
 
-    // Apply theme variables
-    const selectedTheme = appThemes[category]?.find(t => t.name === colorTheme);
-    if (selectedTheme) {
-      const theme = selectedTheme[mode];
-      for (const [key, value] of Object.entries(theme)) {
-        root.style.setProperty(key, value);
-      }
-    }
+    const themeToClassName = (themeName: string) => themeName.toLowerCase().replace(/[\s_&]+/g, '-');
 
+    // Remove all color theme classes
+    const allThemeClassNames = Object.values(appThemes).flat().map(t => themeToClassName(t.name));
+    root.classList.remove(...allThemeClassNames);
+    
+    // Add current color theme class
+    root.classList.add(themeToClassName(colorTheme));
 
     try {
       localStorage.setItem(storageKey, JSON.stringify({ mode, colorTheme, category }))

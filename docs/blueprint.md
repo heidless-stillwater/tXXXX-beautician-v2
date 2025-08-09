@@ -1,13 +1,21 @@
-# **App Name**: Text Display
+# **App Name**: BeautiPro
 
 ## Core Features:
 
-- Text Display: Display the text 'cs-app base text' prominently on the screen.
+- About Section: Display 'About' section with beautician's background and philosophy.
+- Services Section: Display a detailed list of services offered, including descriptions and pricing.
+- CTA Section: Call-to-action section with a clear and compelling message.
+- AI Pro Tips Section: An interactive section where users can get AI-generated beautician tips using an AI tool.
+- Testimonials Section: Display client testimonials to build trust and credibility.
+- Contact Section: Contact section with a form and contact details, including website, email, address (Woodberry Down, London N4 2TG), and phone number (1234 567 890).
+- Sticky Header: Sticky header with logo, site name, navigation links, phone number (1234 567 890), and a 'Start Here' button linking to the Contact section.
 
 ## Style Guidelines:
 
-- Primary color: Vivid purple (#A020F0) for a bold, eye-catching effect.
-- Background color: Light gray (#EEEEEE), a very desaturated, bright version of the purple, to ensure readability.
-- Accent color: Electric blue (#7DF9FF) for highlighting interactions.
-- Font: 'Inter', a grotesque-style sans-serif for clear, readable text.
-- Center the text horizontally and vertically for maximum impact.
+- Primary color: Muted Lavender (#D0B8FF) to convey a sense of calm, beauty, and trustworthiness.
+- Background color: Very light lavender (#F5F0FF), providing a soft and clean backdrop.
+- Accent color: Soft peach (#FFD8B1) to add a touch of warmth and contrast for calls to action.
+- Body and headline font: 'Alegreya', a humanist serif with an elegant, intellectual, contemporary feel.
+- Use elegant and minimalist icons to represent services and key features.
+- A clean and modern layout with clear sections and a consistent design language.
+- Subtle animations and transitions to enhance user experience and engagement.
