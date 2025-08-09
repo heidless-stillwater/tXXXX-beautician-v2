@@ -44,7 +44,7 @@ const descriptiveThemeNames: Record<string, string> = {
   SET_1_PALETTE_8: 'Vaporwave Violet',
   SET_1_PALETTE_9: 'Growth Green',
   SET_1_PALETTE_10: 'Azure Gleam',
-  SET_1_PALETTE_11: 'SparkLink Electric',
+  'SparkLink Electric': 'SparkLink Electric',
   SET_1_PALETTE_12: 'Emerald Echo',
   SET_1_PALETTE_13: 'Arctic Blue',
   SET_1_PALETTE_14: 'Ocean Current',
