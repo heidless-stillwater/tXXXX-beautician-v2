@@ -26,6 +26,7 @@ const categoryLabels: Record<ThemeCategory, string> = {
 }
 
 const descriptiveThemeNames: Record<string, string> = {
+  'BeautiPro': 'BeautiPro',
   'CoachSync Green': 'CoachSync Green',
   'Ruby & Sky': 'Ruby & Sky',
   'Coolish Slate': 'Coolish Slate',
@@ -33,6 +34,7 @@ const descriptiveThemeNames: Record<string, string> = {
   'Indigo & Amber': 'Indigo & Amber',
   'Indigo Night': 'Indigo Night',
   'Emerald Isle': 'Emerald Isle',
+  'SparkLink Electric': 'SparkLink Electric',
   SET_1_PALETTE_0: 'Ocean Breeze',
   SET_1_PALETTE_1: 'Cosmic Indigo',
   SET_1_PALETTE_2: 'Coral Grove',
@@ -44,7 +46,7 @@ const descriptiveThemeNames: Record<string, string> = {
   SET_1_PALETTE_8: 'Vaporwave Violet',
   SET_1_PALETTE_9: 'Growth Green',
   SET_1_PALETTE_10: 'Azure Gleam',
-  'SparkLink Electric': 'SparkLink Electric',
+  SET_1_PALETTE_11: 'Cyber Sapphire',
   SET_1_PALETTE_12: 'Emerald Echo',
   SET_1_PALETTE_13: 'Arctic Blue',
   SET_1_PALETTE_14: 'Ocean Current',

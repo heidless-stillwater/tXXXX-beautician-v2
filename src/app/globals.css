@@ -59,6 +59,50 @@
 }
 
 @layer base {
+  :root.beautipro, .beautipro {
+    --background: 260 100% 97.1%;
+    --foreground: 259 30% 20%;
+    --card: 260 100% 100%;
+    --card-foreground: 259 30% 20%;
+    --popover: 260 100% 100%;
+    --popover-foreground: 259 30% 20%;
+    --primary: 259 100% 87.3%;
+    --primary-foreground: 259 30% 20%;
+    --secondary: 260 60% 92%;
+    --secondary-foreground: 259 30% 20%;
+    --muted: 260 60% 92%;
+    --muted-foreground: 260 30% 45%;
+    --accent: 33 100% 84.9%;
+    --accent-foreground: 33 50% 25%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 260 30% 88%;
+    --input: 260 30% 92%;
+    --ring: 259 100% 87.3%;
+  }
+
+  .dark.beautipro {
+    --background: 259 20% 10%;
+    --foreground: 260 100% 97.1%;
+    --card: 259 20% 12%;
+    --card-foreground: 260 100% 97.1%;
+    --popover: 259 20% 10%;
+    --popover-foreground: 260 100% 97.1%;
+    --primary: 259 100% 87.3%;
+    --primary-foreground: 259 30% 20%;
+    --secondary: 259 20% 20%;
+    --secondary-foreground: 260 100% 97.1%;
+    --muted: 259 20% 20%;
+    --muted-foreground: 260 100% 80%;
+    --accent: 33 100% 84.9%;
+    --accent-foreground: 33 50% 25%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 259 20% 20%;
+    --input: 259 20% 20%;
+    --ring: 259 100% 87.3%;
+  }
+
   :root.coachsync-green, .coachsync-green {
     --background: 135 100% 97%;
     --foreground: 240 10% 3.9%;
@@ -365,6 +409,50 @@
     --border: 208 7% 35%;
     --input: 208 7% 35%;
     --ring: 134 61% 50%;
+  }
+
+  :root.sparklink-electric, .sparklink-electric {
+    --background: 220 13% 96%;
+    --foreground: 220 9% 10%;
+    --card: 220 13% 96%;
+    --card-foreground: 220 9% 10%;
+    --popover: 220 13% 96%;
+    --popover-foreground: 220 9% 10%;
+    --primary: 195 85% 41%;
+    --primary-foreground: 356 100% 97%;
+    --secondary: 220 13% 91%;
+    --secondary-foreground: 220 9% 10%;
+    --muted: 220 13% 91%;
+    --muted-foreground: 220 9% 45%;
+    --accent: 38 92% 50%;
+    --accent-foreground: 38 92% 5%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 13% 88%;
+    --input: 220 13% 88%;
+    --ring: 195 85% 41%;
+  }
+
+  .dark.sparklink-electric {
+    --background: 220 9% 10%;
+    --foreground: 220 13% 96%;
+    --card: 220 9% 10%;
+    --card-foreground: 220 13% 96%;
+    --popover: 220 9% 10%;
+    --popover-foreground: 220 13% 96%;
+    --primary: 195 85% 41%;
+    --primary-foreground: 356 100% 97%;
+    --secondary: 220 13% 15%;
+    --secondary-foreground: 220 13% 96%;
+    --muted: 220 13% 15%;
+    --muted-foreground: 220 9% 55%;
+    --accent: 38 92% 50%;
+    --accent-foreground: 38 92% 5%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 13% 20%;
+    --input: 220 13% 20%;
+    --ring: 195 85% 41%;
   }
 
   :root.red, .red { --primary: 0 72% 51%; --accent: 0 86% 97%; }

@@ -17,8 +17,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        body: ["'Lato'", "sans-serif"],
-        headline: ["'Inter'", "sans-serif"],
+        body: ["'Alegreya'", "serif"],
+        headline: ["'Alegreya'", "serif"],
       },
       colors: {
         background: "hsl(var(--background))",

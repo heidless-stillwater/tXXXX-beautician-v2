@@ -36,8 +36,8 @@ const ThemeProviderContext = React.createContext<ThemeProviderState>(initialStat
 export function ThemeProvider({
   children,
   defaultMode = defaultTheme.mode,
-  defaultThemeName = "CoachSync Green",
-  defaultCategory = "bespokeThemes",
+  defaultThemeName = defaultTheme.name,
+  defaultCategory = defaultTheme.category,
   storageKey = 'app-ui-theme',
   ...props
 }: ThemeProviderProps) {
