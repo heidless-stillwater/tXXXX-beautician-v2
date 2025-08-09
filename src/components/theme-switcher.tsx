@@ -26,6 +26,40 @@ const categoryLabels: Record<ThemeCategory, string> = {
   customThemes: 'Custom',
 }
 
+const descriptiveThemeNames: Record<string, string> = {
+  'CoachSync Green': 'CoachSync Green',
+  'Ruby & Sky': 'Ruby & Sky',
+  'Coolish Slate': 'Coolish Slate',
+  'Fuchsia & Cyan': 'Fuchsia & Cyan',
+  'Indigo & Amber': 'Indigo & Amber',
+  'Indigo Night': 'Indigo Night',
+  'Emerald Isle': 'Emerald Isle',
+  'SparkLink Electric': 'SparkLink Electric',
+  'Ocean Breeze': 'Ocean Breeze',
+  'Cosmic Indigo': 'Cosmic Indigo',
+  'Coral Grove': 'Coral Grove',
+  'Red Sky': 'Red Sky',
+  'Cool Slate': 'Cool Slate',
+  'Pastel Sky': 'Pastel Sky',
+  'Neon Fusion': 'Neon Fusion',
+  'Material Blue': 'Material Blue',
+  'Vaporwave Violet': 'Vaporwave Violet',
+  'Growth Green': 'Growth Green',
+  'Azure Gleam': 'Azure Gleam',
+  'Cyber Sapphire': 'Cyber Sapphire',
+  'Emerald Echo': 'Emerald Echo',
+  'Glacial Blue': 'Glacial Blue',
+  'Arctic Blue': 'Arctic Blue',
+  'Oceanic Teal': 'Oceanic Teal',
+  'Azure Mist': 'Azure Mist',
+  'Crimson Depths': 'Crimson Depths',
+  'Default Theme Reborn': 'Default Theme Reborn',
+};
+
+function getDescriptiveThemeName(themeName: string): string {
+    return descriptiveThemeNames[themeName] || themeName;
+}
+
 function ThemeColorSwatch({ theme, size = 'sm' }: { theme: ThemeDefinition; size?: 'sm' | 'md' }) {
     const { mode } = useTheme();
     const sizeClasses = size === 'md' ? 'w-4 h-4' : 'w-3 h-3'
@@ -80,7 +114,7 @@ function ThemeMenuItem({ theme, category, isActive }: {
       className="flex items-center justify-between gap-2 cursor-pointer"
     >
       <div className="flex items-center gap-2">
-        <span>{theme.name}</span>
+        <span>{getDescriptiveThemeName(theme.name)}</span>
       </div>
       <div className="flex items-center gap-2">
         <ThemeColorSwatch theme={theme} />
